@@ -4,9 +4,6 @@
 
 {{{
 
-# KCM Strategy
-{"op":"transform","class":"org.onebusaway.king_county_metro_gtfs.transformations.KingCountyMetroStrategy","base_url":"https://raw.github.com/wiki/camsys/onebusaway-application-modules"}
-
 # Fix the Rapid Ride C and D Line route short names
 {"op":"update","match":{"class":"Route","shortName":"673"},"update":{"shortName":"C Line"}}
 {"op":"update","match":{"class":"Route","shortName":"674"},"update":{"shortName":"D Line"}}
