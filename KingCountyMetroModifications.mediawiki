@@ -110,6 +110,8 @@
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"348","routeTo":"345","stopId":"23273"}}
 
 # arrival time issue
+
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"22750462"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75135"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75121"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75122"}}
