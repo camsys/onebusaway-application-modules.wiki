@@ -109,4 +109,16 @@
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"348","stopId":"17024"}}
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"348","routeTo":"345","stopId":"23273"}}
 
+# remote stop times that also exist in frequence
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75135"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75121"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75122"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75123"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75124"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75125"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25280"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25281"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25282"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25283"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25284"}}
 }}}
