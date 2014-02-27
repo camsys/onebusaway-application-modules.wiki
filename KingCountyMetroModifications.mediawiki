@@ -112,7 +112,9 @@
 
 
 # arrival time issue
+
 {"op":"remove","match":{"class":"StopTime","trip.id.id":"25101440"}}
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101441"}}
 
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75135"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75121"}}
