@@ -1,1 +1,4 @@
-{}
+{{{
+// useless op
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"CB75135"}}
+}}}
