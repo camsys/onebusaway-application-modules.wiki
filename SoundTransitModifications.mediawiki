@@ -6,17 +6,17 @@
 
 # custom additions by sheldonabrown
 # arrival time issue
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75135"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75121"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75122"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75123"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75124"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75125"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25280"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25281"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25282"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25283"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25284"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75135"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75121"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75122"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75123"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75124"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75125"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25280"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25281"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25282"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25283"}}
+#{"op":"remove","match":{"class":"StopTime","trip.id.id":"C25284"}}
 # Remove Stop Times that also exist in fequency
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043721"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043902"}}
