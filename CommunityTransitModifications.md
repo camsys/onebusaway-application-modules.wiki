@@ -1,5 +1,14 @@
 {{{
+    # 510 is duplicated between ST and CT; ST data is more complete
+    {"op":"remove","match":{"class":"Route","shortName":"510"}},
+    {"op":"remove","match":{"class":"Trip","route.id.id":"510"}}
+    # 511 is duplicated between ST and CT; ST data is more complete
+    {"op":"remove","match":{"class":"Route","shortName":"511"}},
+    {"op":"remove","match":{"class":"Trip","route.id.id":"511"}}
     # 512 is duplicated between ST and CT; ST data is more complete
     {"op":"remove","match":{"class":"Route","shortName":"512"}},
     {"op":"remove","match":{"class":"Trip","route.id.id":"512"}}
+    # 513 is duplicated between ST and CT; ST data is more complete
+    {"op":"remove","match":{"class":"Route","shortName":"513"}},
+    {"op":"remove","match":{"class":"Trip","route.id.id":"513"}}
 }}}
