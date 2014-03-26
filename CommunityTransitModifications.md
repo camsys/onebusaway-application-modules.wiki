@@ -14,5 +14,8 @@
     # 532 is duplicated between ST and CT; ST data is more complete
     {"op":"remove","match":{"class":"Route","shortName":"532"}},
     {"op":"remove","match":{"class":"Trip","route.id.id":"532"}}
+    # 535 is duplicated between ST and CT; ST data is more complete
+    {"op":"remove","match":{"class":"Route","shortName":"535"}},
+    {"op":"remove","match":{"class":"Trip","route.id.id":"535"}}
 
 }}}
