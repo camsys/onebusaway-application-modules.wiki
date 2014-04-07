@@ -12,7 +12,7 @@
 {"op":"update","match":{"class":"Stop"},"strings":{"name":{"\\s+\\[\\wb\\]\\s*$":""}}}
 
 # Fix a bad shape
-{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"44","shape":"g|e~Gn`xlV?sA[aBC{BQoETlED|BV`B?rA","match_start":false,"match_end":false}
-{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"46","shape":"g|e~Gn`xlV?sA[aBC{BQoETlED|BV`B?rA","match_start":false,"match_end":false}
+#{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"44","shape":"g|e~Gn`xlV?sA[aBC{BQoETlED|BV`B?rA","match_start":false,"match_end":false}
+#{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"46","shape":"g|e~Gn`xlV?sA[aBC{BQoETlED|BV`B?rA","match_start":false,"match_end":false}
 
 }}}
