@@ -5,6 +5,8 @@
 {"op":"update","match":{"class":"Stop","id.id":"SeaSB"},"update":{"lat":47.4452911,"lon":-122.2969875}}
 
 # custom additions by sheldonabrown
+# trip has both stoptimes and frequencies
+{"op":"remove","match":{"class":"StopTime","trip.id.id":"3539104"}}
 # arrival time issue
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75135"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"C75121"}}
