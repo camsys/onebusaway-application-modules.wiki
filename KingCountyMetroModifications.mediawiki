@@ -109,5 +109,9 @@
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"348","stopId":"17024"}}
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"348","routeTo":"345","stopId":"23273"}}
 
+{"op":"remove","match":{"class":"StopTime","trip.blockId":"3611407"}}
+{"op":"remove","match":{"class":"StopTime","trip.blockId":"3611404"}}
+{"op":"remove","match":{"class":"StopTime","trip.blockId":"3611418"}}
+
 {"op":"calendar_simplification"}
 }}}
