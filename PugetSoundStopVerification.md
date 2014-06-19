@@ -15,7 +15,7 @@
 # NOTE: this file conveniently mimics the format of the stop consolidation file
 {{{
 1_280 29_1079 3_4241 3_15742
-1_360 3_245 29_2631
+1_360 3_223 29_2631
 1_320 3_1772 29_2909
 1_99253      3_671
 1_99252      3_670
