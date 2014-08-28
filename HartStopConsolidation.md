@@ -1,6 +1,7 @@
 #summary HART consolidated stops		 
  
-{{{	
+{{{
+
 Hillsborough Area Regional Transit_6497	USF BullRunner_715	
 Hillsborough Area Regional Transit_3113	USF BullRunner_320	
 Hillsborough Area Regional Transit_3110	USF BullRunner_314	
@@ -13,4 +14,5 @@ Hillsborough Area Regional Transit_7441		PSTA_4463
 Hillsborough Area Regional Transit_5400		PSTA_6351
 Hillsborough Area Regional Transit_5401		PSTA_6352
 Hillsborough Area Regional Transit_6938		PSTA_6361
+
 }}}
