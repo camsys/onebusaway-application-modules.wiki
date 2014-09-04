@@ -41,8 +41,7 @@ Hillsborough&nbspArea&nbspRegional&nbspTransit_4614	USF&nbspBullRunner_425
 Hillsborough&nbspArea&nbspRegional&nbspTransit_4213	USF&nbspBullRunner_445	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_4616	USF&nbspBullRunner_449	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_4617	USF&nbspBullRunner_905	
-Hillsborough&nbspArea&nbspRegional&nbspTransit_4619	USF&nbspBullRunner_911	
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7406	USF&nbspBullRunner_X	
+Hillsborough&nbspArea&nbspRegional&nbspTransit_4619	USF&nbspBullRunner_911		
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7407	USF&nbspBullRunner_821	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7408	USF&nbspBullRunner_827	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7688	USF&nbspBullRunner_829	
