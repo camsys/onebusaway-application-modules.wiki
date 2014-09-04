@@ -7,16 +7,6 @@ Hillsborough&nbspArea&nbspRegional&nbspTransit_3113	USF&nbspBullRunner_320
 Hillsborough&nbspArea&nbspRegional&nbspTransit_3110	USF&nbspBullRunner_314	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_4607	USF&nbspBullRunner_346	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_6964	USF&nbspBullRunner_319	
-Hillsborough&nbspArea&nbspRegional&nbspTransit_4254		PSTA_3897
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7438		PSTA_4663
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7440		PSTA_4474
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7441		PSTA_4463
-Hillsborough&nbspArea&nbspRegional&nbspTransit_5400		PSTA_6351
-Hillsborough&nbspArea&nbspRegional&nbspTransit_5401		PSTA_6352
-Hillsborough&nbspArea&nbspRegional&nbspTransit_6938		PSTA_6361
-Hillsborough&nbspArea&nbspRegional&nbspTransit_6968		PSTA_6620
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7445		PSTA_6362
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7446		PSTA_6482
 Hillsborough&nbspArea&nbspRegional&nbspTransit_6528	USF&nbspBullRunner_715	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_1618	USF&nbspBullRunner_508	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_4543	USF&nbspBullRunner_504	
@@ -45,6 +35,5 @@ Hillsborough&nbspArea&nbspRegional&nbspTransit_4619	USF&nbspBullRunner_911
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7407	USF&nbspBullRunner_821	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7408	USF&nbspBullRunner_827	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7688	USF&nbspBullRunner_829	
-Hillsborough&nbspArea&nbspRegional&nbspTransit_7576		PSTA_8220
 
 }}}
