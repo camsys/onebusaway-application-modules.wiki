@@ -1,5 +1,4 @@
-#summary Hart consolidated stops		 
- 
-{{{		 
-Hillsborough&nbspArea&nbspRegional&nbspTransit_3105  USF&nbspBullRunner_203		 	 
-}}}		 
+#summary Hart consolidated stop 
+{{{
+Hillsborough&nbspArea&nbspRegional&nbspTransit_3105     USF&nbspBullRunner_203
+}}}
