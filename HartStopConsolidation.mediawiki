@@ -1,5 +1,7 @@
-#summary Hart consolidated stop 
+#summary HART consolidated stops
+
 {{{
+
 Hillsborough&nbspArea&nbspRegional&nbspTransit_6497	USF&nbspBullRunner_715	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_3113	USF&nbspBullRunner_320	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_3110	USF&nbspBullRunner_314	
@@ -45,4 +47,5 @@ Hillsborough&nbspArea&nbspRegional&nbspTransit_7407	USF&nbspBullRunner_821
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7408	USF&nbspBullRunner_827	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7688	USF&nbspBullRunner_829	
 Hillsborough&nbspArea&nbspRegional&nbspTransit_7576		PSTA_8220
+
 }}}
