@@ -108,6 +108,11 @@
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"331","stopId":"5493"}}
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"348","stopId":"17024"}}
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"348","routeTo":"345","stopId":"23273"}}
+{"op":"remove","match":{"class":"Trip","trip.id.id":"25101555"}}
+{"op":"remove","match":{"class":"Trip","trip.id.id":"25101554"}}
+{"op":"remove","match":{"class":"Trip","trip.id.id":"25101557"}}
+{"op":"remove","match":{"class":"Trip","trip.id.id":"25101556"}}
+{"op":"remove","match":{"class":"Trip","trip.id.id":"25101551"}}
 
 {"op":"calendar_simplification"}
 }}}
