@@ -121,5 +121,5 @@
 {"op":"remove","match":{"class":"StopTime","trip.id.id":"25101561"}}
 {"op":"remove","match":{"class":"StopTime","trip.id.id":"25101562"}}
 
-{"op":"calendar_simplification"}
+#{"op":"calendar_simplification"}
 }}}
