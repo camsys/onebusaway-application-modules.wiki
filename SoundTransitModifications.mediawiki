@@ -1,4 +1,3 @@
-#summary Sound Transit GTFS Modifications
 {{{
 {"op":"update","match":{"class":"Route","shortName":"LINK"},"update":{"longName":"Link light rail"}}
 {"op":"update","match":{"class":"Route","id":"TLINK"},"update":{"longName":"Tacoma Link light rail"}}
