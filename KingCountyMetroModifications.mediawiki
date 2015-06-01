@@ -116,18 +116,5 @@
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"331","stopId":"5493"}}
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"348","stopId":"17024"}}
 {"op":"add","obj":{"class":"PatternPair","routeFrom":"348","routeTo":"345","stopId":"23273"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101551"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101552"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101553"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101554"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101555"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101556"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101557"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101558"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101559"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101560"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101561"}}
-{"op":"remove","match":{"class":"StopTime","trip.id.id":"25101562"}}
 
-#{"op":"calendar_simplification"}
 }}}
