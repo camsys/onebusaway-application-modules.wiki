@@ -4,7 +4,7 @@
 
 {{{
 # add back stop 380
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":380, "stop_code":"", "stop_name":"2 AVE EXT S & S WASHINGTON ST", "stop_desc":"", "stop_lat":47.6004562, "stop_lon":-122.330948, "zone_id":"21", "stop_url":"", "location_type":"","parent_station":"","stop_timezone":"America/Los_Angeles"}}
+{"op":"add", "obj":{"file":"stops.txt", "stop_id":"380", "stop_code":"", "stop_name":"2 AVE EXT S & S WASHINGTON ST", "stop_desc":"", "stop_lat":47.6004562, "stop_lon":-122.330948, "zone_id":"21", "stop_url":"", "location_type":"","parent_station":"","stop_timezone":"America/Los_Angeles"}}
 # Fix the Rapid Ride C and D Line route short names
 {"op":"update","match":{"class":"Route","shortName":"673"},"update":{"shortName":"C Line"}}
 {"op":"update","match":{"class":"Route","shortName":"674"},"update":{"shortName":"D Line"}}
