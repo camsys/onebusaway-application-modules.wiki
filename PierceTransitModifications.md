@@ -2,20 +2,20 @@
 
 {{{
 # Add Sound Transit as an agency
-{"op":"add","objType":"gtfs","obj":{"class":"Agency","id":"ST","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
+#{"op":"add","objType":"gtfs","obj":{"class":"Agency","id":"ST","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
 # Change appropriate routes from PT to ST
-{"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"574"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"577"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"578"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"586"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"590"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"592"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"593"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"594"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"595"},"update":{"agency":"ST"}}
-{"op":"update","match":{"class":"Route","shortName":"599"},"update":{"agency":"ST"}}
+{"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"574"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"577"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"578"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"586"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"590"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"592"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"593"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"594"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"595"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"599"},"update":{"agency":"40"}}
 
 # fixup route names
 {"op":"update","match":{"class":"Route","shortName":"560"},"update":{"longName":"Bellevue - Sea-Tac - W. Seattle"}}
