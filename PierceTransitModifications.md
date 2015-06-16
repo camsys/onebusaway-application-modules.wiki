@@ -1,8 +1,10 @@
 #summary Pierce Transit GTFS Modifications
 
 {{{
-# Add Sound Transit as an agency
-#{"op":"add","objType":"gtfs","obj":{"class":"Agency","id":"ST","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
+
+#unify name/url of ST
+{"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
+
 
 # Change appropriate routes from PT to ST
 {"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"40"}}
