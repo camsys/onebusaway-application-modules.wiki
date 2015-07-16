@@ -3,6 +3,7 @@
 # Note that this file is designed to be machine readable, so the full wiki syntax should not be used.
 
 {{{
+
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
@@ -29,6 +30,7 @@
 {"op":"update","match":{"class":"Route","shortName":"F Line"},"update":{"longName":"F-Line Rapid Ride"}}
 
 # Some ST Fixes
+{"op":"update","match":{"class":"Route","shortName":"522"},"update":{"longName":"Woodinville - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"545"},"update":{"longName":"Redmond - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"550"},"update":{"longName":"Bellevue - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"554"},"update":{"longName":"Issaquah - Seattle"}}
@@ -36,6 +38,7 @@
 {"op":"update","match":{"class":"Route","shortName":"542"},"update":{"longName":"Redmond - University District"}}
 {"op":"update","match":{"class":"Route","shortName":"555"},"update":{"longName":"Issaquah - Northgate"}}
 {"op":"update","match":{"class":"Route","shortName":"556"},"update":{"longName":"Issaquah - Northgate"}}
+{"op":"update","match":{"class":"Route","shortName":"LINK"},"update":{"longName":"Link light rail"}}
 
 {"op":"update","match":{"class":"Frequency","trip.route.shortName":"A Line"},"update":{"labelOnly":2}}
 {"op":"update","match":{"class":"Frequency","trip.route.shortName":"B Line"},"update":{"labelOnly":2}}

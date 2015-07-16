@@ -4,10 +4,9 @@
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
 # fix route names
-{"op":"update","match":{"class":"Route","shortName":"LINK"},"update":{"longName":"Link light rail"}}
-{"op":"update","match":{"class":"Route","id":"TLINK"},"update":{"longName":"Tacoma Link light rail"}}
-{"op":"update","match":{"class":"Route","id":"SNDR_S"},"update":{"longName":"Sounder Lakewood - Seattle"}}
-{"op":"update","match":{"class":"Route","id":"SNDR_N"},"update":{"longName":"Sounder Everett - Seattle"}}
+{"op":"update","match":{"class":"Route","id,id":"TLINK"},"update":{"longName":"Tacoma Link light rail"}}
+{"op":"update","match":{"class":"Route","id.id":"SNDR_TL"},"update":{"longName":"Sounder Lakewood - Seattle"}}
+{"op":"update","match":{"class":"Route","id.id":"SNDR_EV"},"update":{"longName":"Sounder Everett - Seattle"}}
 
 
 # Adjust stop locations for the two Link Light Rail terminals at Sea-Tac airport
