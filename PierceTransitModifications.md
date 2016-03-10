@@ -42,6 +42,29 @@
 # Fix a bad shape
 {"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
 
+# Add fare attributes
+{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"3", "fare_id":"1", "price":"2.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"40", "fare_id":"31", "price":"2.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"40", "fare_id":"32", "price":"3.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+
+# Add fare rules
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"1", "destination_id":"1" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"2", "destination_id":"2" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"3", "destination_id":"3" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"4", "destination_id":"4" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"2" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"3" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"4" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"1" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"3" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"4" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"1" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"2" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"4" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"1" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"2" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"3" }}
+
 # Add zone information to stops. Data comes from "PT- revised fare zones.xlsx" in Axosoft #2217
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"100"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1000"}, "update":{"zone_id":"3"}}

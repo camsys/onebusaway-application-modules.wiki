@@ -136,4 +136,17 @@
 #{"op":"add","obj":{"class":"PatternPair","routeFrom":"345","routeTo":"348","stopId":"17024"}}
 #{"op":"add","obj":{"class":"PatternPair","routeFrom":"348","routeTo":"345","stopId":"23273"}}
 
+# Fare attributes
+{"op":"update", "match":{"file":"fare_attributes.txt"}, "update":{"agency_id":"1"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "915"}, "update":{"agency_id":"23"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "501"}, "update":{"agency_id":"40"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "502"}, "update":{"agency_id":"40"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "901"}, "update":{"agency_id":"40"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "902"}, "update":{"agency_id":"40"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "903"}, "update":{"agency_id":"40"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "904"}, "update":{"agency_id":"40"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "700"}, "update":{"agency_id":"KMD"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "701"}, "update":{"agency_id":"KMD"}}
+
+
 }}}
