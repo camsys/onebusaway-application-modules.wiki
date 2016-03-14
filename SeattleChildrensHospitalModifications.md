@@ -1,4 +1,5 @@
-#summary Community Transit GTFS Modifications
+#summary Seattle Childrens Hospital GTFS Modifications
+
 {{{
 
 # Add fare attributes
