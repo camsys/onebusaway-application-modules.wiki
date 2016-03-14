@@ -43,11 +43,47 @@
 {"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
 
 # Add fare attributes
-{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"3", "fare_id":"1", "price":"2.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"40", "fare_id":"31", "price":"2.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"40", "fare_id":"32", "price":"3.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.0", "youth_price":"0.75", "senior_price":"0.75", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"31", "price":"2.5", "youth_price":"1.25", "senior_price":"3.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"32", "price":"3.5", "youth_price":"2.5", "senior_price":"1.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
 
 # Add fare rules
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"1"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"10"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"100"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"102"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"11"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"13"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"14"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"16"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"2"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"202"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"206"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"212"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"214"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"28"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"3"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"300"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"4"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"400"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"402"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"409"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"41"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"42"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"425"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"45"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"48"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"497"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"500"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"501"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"51"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"52"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"53"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"54"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"55"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"56"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"57"}}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"63"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"1", "destination_id":"1" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"2", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"3", "destination_id":"3" }}

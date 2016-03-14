@@ -3,8 +3,8 @@
 {{{
 
 # Add fare attributes
-{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"97", "fare_id":"1", "price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "agency_id":"97", "fare_id":"2", "price":"2.25", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"1.0", "youth_price":"0.75", "senior_price":"0.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"2", "price":"2.25", "youth_price":"1.5", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
 
 # Add fare rules
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route":"1" }}"
