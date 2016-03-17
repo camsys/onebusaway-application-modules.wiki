@@ -38,4 +38,21 @@
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043598"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043685"}}
 
+
+# Fare attributes
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "12"}, "update":{"youth_price":"2.5", "senior_price":"1.5"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "13"}, "update":{"youth_price":"2.75", "senior_price":"1.75"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "14"}, "update":{"youth_price":"2.75", "senior_price":"1.75"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "15"}, "update":{"youth_price":"3.0", "senior_price":"2.0"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "16"}, "update":{"youth_price":"3.25", "senior_price":"2"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "17"}, "update":{"youth_price":"3.50", "senior_price":"2.25"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "18"}, "update":{"youth_price":"3.50", "senior_price":"2.25"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "19"}, "update":{"youth_price":"3.75", "senior_price":"2.50"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "20"}, "update":{"youth_price":"4", "senior_price":"2.50"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "21"}, "update":{"youth_price":"4.25", "senior_price":"2.75"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "22"}, "update":{"youth_price":"4.25", "senior_price":"2.75"}}
+{"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "23"}, "update":{"youth_price":"4.50", "senior_price":"3.0"}}
+
+
+
 }}}
