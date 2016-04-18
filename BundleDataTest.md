@@ -44,7 +44,6 @@
 1,Schedule-Date,,,Stop # 59881 Tukwila Station ACS & Longacres Way,1_59881,2015-12-11,
 1,Saturday schedule,,,Stop # 74152 NE 104th St & 170th Ave NE,1_74152,,Saturday
 1,Sunday schedule,,,Stop # 74152 NE 104th St & 170th Ave NE,1_74152,,Sunday
-1,Schedule,,,2 AVE EXT S & S WASHINGTON ST,1_380,,
 1,Schedule,,,Stop # 2765 Mountlake Terrace FS Bay 6,29_2765,,
 1,Schedule-Date,,,Stop # 16104 Aurora Village TC - Bay 4,1_16104,2015-12-11,
 1,Schedule-Date,,,Stop # 22261 SW Roxbury St & 30th Ave SW,1_22261,2015-12-11,
