@@ -40,7 +40,7 @@
 {"op":"remove","match":{"class":"Stop","name":"DUMMY STOP"}}
 
 # Fix a bad shape
-{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
+#{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
 
 # Add fare attributes
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.0", "youth_price":"0.75", "senior_price":"0.75", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
