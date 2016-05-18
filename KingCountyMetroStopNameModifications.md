@@ -268,8 +268,6 @@
 99267,SODO Busway & S Royal Brougham Way
 99270,SODO Busway & S Massachusetts St
 99271,SODO Busway & S Royal Brougham Way
-99604,UW / Husky Stadium Link Station
-99605,UW / Husky Stadium Link Station
 99803,Overlake TC - Bay 6
 99804,Federal Way TC - Layover
 99811,Issaquah Highlands P&R & Highlands Dr NE
