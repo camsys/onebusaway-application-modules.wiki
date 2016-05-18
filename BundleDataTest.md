@@ -42,6 +42,7 @@
 1,RT,,1_100049,Stop # 59881 Tukwila Station ACS & Longacres Way,1_59881,,
 1,RT,,,Stop # 59881 Tukwila Station ACS & Longacres Way,1_59881,,
 1,Schedule-Date,,,Stop # 59881 Tukwila Station ACS & Longacres Way,1_59881,2015-12-11,
+1,Schedule-Date,,,Stop # 16913 Northwest Hospital,1_16913,2016-05-18,
 1,Saturday schedule,,,Stop # 74152 NE 104th St & 170th Ave NE,1_74152,,Saturday
 1,Sunday schedule,,,Stop # 74152 NE 104th St & 170th Ave NE,1_74152,,Sunday
 1,Schedule,,,Stop # 2765 Mountlake Terrace FS Bay 6,29_2765,,
