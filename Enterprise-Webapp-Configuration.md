@@ -1,17 +1,7 @@
-onebusaway-webapp configuration is limited to the data-sources.xml.
+onebusaway-enterprise-*webapp configuration can be accomplished via central configuration service or via a configuration file located in /var/lib/oba/config.json
 
-Included below are some optional configuration snippets.
+The webapp is designed to have reasonable defaults and will launch should config.json not be located.
 
+Included below is an annotated config.json.
 ```
-<bean class="org.onebusaway.presentation.impl.configuration.PropertyConfigurationSource">
-  <property name="properties">
-    <props>
-      <!-- <prop key="hide_home_tab"/> -->
-      <!-- <prop key="hide_tools_tab"/> -->
-      <!-- <prop key="hide_research_tab"/> -->
-      <!-- <prop key="hide_contact_us_tab"/> -->
-      <!-- <prop key="hide_settings_tab"/> -->
-    </props>
-  </property>
-</bean>
 ```
