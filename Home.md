@@ -16,3 +16,4 @@ Documentation specific to the Camsys fork of OneBusAway:
 # Notes
 * [Transit Data Bundle Hot Swapping](https://github.com/camsys/onebusaway-application-modules/wiki/Hot Swapping)
 * [Why Chef?](https://github.com/camsys/onebusaway-application-modules/wiki/Why Chef)
+* [Consolidated Bundle Metrics](https://github.com/camsys/onebusaway-application-modules/wiki/Consolidated Bundle Metrics)
