@@ -43,9 +43,9 @@
 #{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
 
 # Add fare attributes
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.0", "youth_price":"0.75", "senior_price":"0.75", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"31", "price":"2.5", "youth_price":"1.25", "senior_price":"3.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"32", "price":"3.5", "youth_price":"2.5", "senior_price":"1.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.0", "youth_price":"1.0", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"31", "price":"2.75", "youth_price":"1.5", "senior_price":"1", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"32", "price":"3.75", "youth_price":"2.75", "senior_price":"1.75", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
 
 # Add fare rules
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"1"}}
