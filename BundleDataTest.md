@@ -34,6 +34,7 @@
 1,Schedule,A-line,,,1_60921,,
 1,Deleted Route Search,140,,,,,
 1,Route revision,121,1_100020,,,,
+1,Schedule,,,,1_1020,,
 1,Schedule,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
 1,Schedule-Date,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
 1,Schedule-Date,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
