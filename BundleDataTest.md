@@ -37,7 +37,7 @@
 1,Schedule,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
 1,Schedule-Date,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
 1,Schedule-Date,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
-1,Stop Date at Time,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,09:39 PM
+1,Stop Date at Time,,,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,09:29 PM
 1,Stop For Route,,1_100020,Stop #18406 Bell St & 7th Ave,1_18406,2016-07-25,
 1,RT,,1_100049,Stop # 59881 Tukwila Station ACS & Longacres Way,1_59881,,
 1,RT,,,Stop # 59881 Tukwila Station ACS & Longacres Way,1_59881,,
