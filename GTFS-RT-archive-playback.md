@@ -1,5 +1,3 @@
-#GTFS-RT archive playback
-
 `onebusaway-gtfs-realtime-archiver` consumes GTFS-RT and archives it to a database. One can "playback" this data in order to get a historical GTFS-RT feed -- i.e., the feed is read starting at a particular time T, and 30 seconds later, the state of the feed should correspond to T + 30.
 
 The playback functionality can be accessed with the following API calls to the `onebusaway-gtfs-realtime-archiver` deployment:
