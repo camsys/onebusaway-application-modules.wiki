@@ -42,6 +42,23 @@
 # Fix a bad shape
 #{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
 
+# Add pickupType=1 to stops that have "drop off only" in name
+{"op":"update","match":{"class":"StopTime","stop.id":"266"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"267"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"269"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"425"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"590"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"593"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"594"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"596"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"980"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"1569"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"5698"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"13217"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"23125"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"24330"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.id":"26454"},"update":{"pickupType":"1"}}
+
 # Add fare attributes
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.0", "youth_price":"1.0", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"31", "price":"2.75", "youth_price":"1.5", "senior_price":"1", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
