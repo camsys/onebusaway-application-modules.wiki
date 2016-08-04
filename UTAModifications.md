@@ -1,3 +1,4 @@
+{"op":"calendar_simplification"}
 {"op":"remove", "match":{"file":"calendar.txt", "service_id":"23_merged_2787238"}}
 {"op":"remove", "match":{"file":"calendar.txt", "service_id":"13_merged_2787231"}}
 {"op":"remove", "match":{"file":"calendar.txt", "service_id":"150804_merged_2787241"}}
