@@ -6,7 +6,7 @@ The playback functionality can be accessed with the following API calls to the `
 
 or
 
-`/gtfs-realtime/trip-updates?time=<yyyy-MM-dd HH-mm-ss>&interval=<i>&key=<key>`
+`/gtfs-realtime/trip-updates?time=<yyyy-MM-dd HH:mm:ss>&interval=<i>&key=<key>`
 
 Returns GTFS-RT trip updates between time `t-i` and `t` (plus the time since the first request). `t` is a unix epoch such as 1467200871.  An alternate form of this API has been added allowing a simple time representation to be specified directly: `time=2016-08-01 13:01:01`.  `i` is in seconds, such as 30 (default is 30). `key` is a valid OBA API key. This serves two purposes: access control and lightweight session management, so that the system can keep track of the time since first request. Add `debug=true` to get human-readable output. Default output is protocol buffers.
 
