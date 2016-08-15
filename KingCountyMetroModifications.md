@@ -158,5 +158,8 @@
 {"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "915"}, "update":{"price":"2.25", "youth_price":"1.50", "senior_price":"1"}}
 
 
+# Remove all trip_short_name values
+{"op":"update", "match":{"file":"trips.txt"}, "update":{"trip_short_name":""}}
+
 
 }}}
