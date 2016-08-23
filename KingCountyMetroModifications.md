@@ -159,7 +159,7 @@
 
 
 # Remove all trip_short_name values
-{"op":"update", "match":{"file":"trips.txt"}, "update":{"trip_short_name":""}}
+#{"op":"update", "match":{"file":"trips.txt"}, "update":{"trip_short_name":""}}
 
 
 }}}
