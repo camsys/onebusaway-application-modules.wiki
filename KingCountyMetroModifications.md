@@ -161,5 +161,54 @@
 # Remove all trip_short_name values
 #{"op":"update", "match":{"file":"trips.txt"}, "update":{"trip_short_name":""}}
 
+# LINK DEADHEAD Modifications
+{"op":"remove","match":{"class":"Trip", "id.id":"32257826"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258634"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258262"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922345"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258745"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258251"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922342"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258147"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32257825"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258261"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922343"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258635"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258631"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258132"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922497"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922501"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258636"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922338"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922339"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922774"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922498"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922340"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922494"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922229"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922495"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922786"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32323005"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258134"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258632"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922344"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32323003"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922478"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922492"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32351906"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922341"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922304"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258524"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258746"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922346"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258525"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32323004"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258747"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258145"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258633"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258137"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"31922488"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258748"}}
+{"op":"remove","match":{"class":"Trip", "id.id":"32258146"}}
 
 }}}
