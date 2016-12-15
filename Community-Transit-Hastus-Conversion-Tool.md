@@ -29,7 +29,7 @@ The _StopId_ convention is kept intact without manipulation
 Loads shape file _CTRouteStopSequences.shp_ and parses features as routes using these convention labels:
 
     ROUTE: route name
-    RT_VAR: variation
+    RT_VAR: variation (MUST match to a subset of PublicTimeTable/PttPlaceInfo/Description)
     SCHEDULE: schedule type
     $sequenceId: ROUTE - RT_VAR - SCHEDULE
 
