@@ -88,20 +88,20 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"57"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"63"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"1", "destination_id":"1" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"2", "destination_id":"2" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"2", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"3", "destination_id":"3" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"4", "destination_id":"4" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"2" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"3" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"4" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"1" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"3" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"4" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"1" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"3" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"4" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"1" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"2" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"4" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"1" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"2" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"3" }}
 
 # Add zone information to stops. Data comes from "PT- revised fare zones.xlsx" in Axosoft #2217
