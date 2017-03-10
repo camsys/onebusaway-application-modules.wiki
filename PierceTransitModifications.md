@@ -71,7 +71,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"102"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"11"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"13"}}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"14"}}
+# {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"14"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"16"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"2"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"202"}}
