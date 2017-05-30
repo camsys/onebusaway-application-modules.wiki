@@ -54,4 +54,7 @@
 {"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "23"}, "update":{"youth_price":"4.50", "senior_price":"3.0"}}
 
 
+# Feed info
+{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"40"}
+
 }}}

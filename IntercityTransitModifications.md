@@ -47,4 +47,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route":"8" }}"
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route":"9" }}"
 
+# Feed info
+{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"19"}
+
 }}}

@@ -1554,4 +1554,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "origin_id":"1", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "origin_id":"2", "destination_id":"1" }}
 
+# Feed info
+{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"29"}
+
 }}}

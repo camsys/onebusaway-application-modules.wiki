@@ -2597,4 +2597,7 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"998"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"999"}, "update":{"zone_id":"3"}}
 
+# Feed info
+{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"3"}
+
 }}}

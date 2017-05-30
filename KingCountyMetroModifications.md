@@ -211,4 +211,7 @@
 #{"op":"remove","match":{"class":"Trip", "id.id":"32258748"}}
 #{"op":"remove","match":{"class":"Trip", "id.id":"32258146"}}
 
+# Feed info
+{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"1"}
+
 }}}
