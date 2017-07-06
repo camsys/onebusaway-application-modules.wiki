@@ -2598,7 +2598,7 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"999"}, "update":{"zone_id":"3"}}
 
 # trip no longer serves last few stops
-{"op":"trim_trip", "match":{"file":"trips.txt", "route_id":"592"}, "from_stop_id":"6220", "to_stop_id":"1571"}
+{"op":"trim_trip", "match":{"file":"trips.txt", "trip_headsign":"Olympia Via Lakewood"}, "from_stop_id":"6220", "to_stop_id":"1571"}
 
 # Feed info
 {"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"3"}
