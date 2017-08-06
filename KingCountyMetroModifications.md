@@ -158,7 +158,7 @@
 {"op":"update", "match":{"file":"fare_attributes.txt", "fare_id": "915"}, "update":{"price":"2.25", "youth_price":"1.50", "senior_price":"1"}}
 
 # LINK fares
-{"op":"transform","class":"org.onebusaway.gtfs_transformer.impl.StopMatrixFareModificationStrategy","route_id":"100479","csv_url":"https://raw.githubusercontent.com/wiki/camsys/onebusaway-application-modules/LinkFareMatrix.md","initial_fare_id":"1000", "youth_price":"1.5", "senior_price":"1.0"}
+#{"op":"transform","class":"org.onebusaway.gtfs_transformer.impl.StopMatrixFareModificationStrategy","route_id":"100479","csv_url":"https://raw.githubusercontent.com/wiki/camsys/onebusaway-application-modules/LinkFareMatrix.md","initial_fare_id":"1000", "youth_price":"1.5", "senior_price":"1.0"}
 
 # Remove all trip_short_name values
 #{"op":"update", "match":{"file":"trips.txt"}, "update":{"trip_short_name":""}}
