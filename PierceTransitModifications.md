@@ -44,6 +44,11 @@
 
 # Add pickupType=1 to stops that have "drop off only" in name
 {"op":"update","match":{"class":"StopTime","stop.name":"Howell St & Minor Ave - drop off only"},"update":{"pickupType":"1"}}
+# and a few more....
+{"op":"update","match":{"class":"StopTime","stop.name":"Eastlake Ave E & W Harrison St"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.name":"NIS-Layover for buses preparing to depart"},"update":{"pickupType":"1"}}
+{"op":"update","match":{"class":"StopTime","stop.name":"Layover area for buses"},"update":{"pickupType":"1"}}
+
 
 # Add fare attributes
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.0", "youth_price":"1.0", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
