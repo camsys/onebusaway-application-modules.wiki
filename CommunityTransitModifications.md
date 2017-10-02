@@ -6,12 +6,12 @@
 {"op":"add","obj":{"file":"agency.txt", "agency_id":"40", "agency_name":"Sound Transit", "agency_url":"http://www.soundtransit.org", "agency_timezone":"America/Los_Angeles", "agency_lang":"EN", "agency_phone":"(800) 201-4900"}}  
 
 # 500-series routes should be ST-branded
-{"op":"update","match":{"class":"Route","shortName":"510"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"511"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"512"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"513"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"532"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"535"},"update":{"agency":"40"}}
+#{"op":"update","match":{"class":"Route","shortName":"510"},"update":{"agency":"40"}}
+#{"op":"update","match":{"class":"Route","shortName":"511"},"update":{"agency":"40"}}
+#{"op":"update","match":{"class":"Route","shortName":"512"},"update":{"agency":"40"}}
+#{"op":"update","match":{"class":"Route","shortName":"513"},"update":{"agency":"40"}}
+#{"op":"update","match":{"class":"Route","shortName":"532"},"update":{"agency":"40"}}
+#{"op":"update","match":{"class":"Route","shortName":"535"},"update":{"agency":"40"}}
   
 {"op":"update","match":{"class":"Route","shortName":"701"},"update":{"shortName":"Swift"}}
 {"op":"update","match":{"class":"Route","shortName":"512"},"update":{"longName":"Everett - Seattle"}}
