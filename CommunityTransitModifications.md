@@ -3,7 +3,7 @@
 {{{
   
 # create ST agency
-${"op":"add","obj":{"file":"agency.txt", "agency_id":"40", "agency_name":"Sound Transit", "agency_url":"http://www.soundtransit.org", "agency_timezone":"America/Los_Angeles", "agency_lang":"EN", "agency_phone":"(800) 201-4900"}}  
+#{"op":"add","obj":{"file":"agency.txt", "agency_id":"40", "agency_name":"Sound Transit", "agency_url":"http://www.soundtransit.org", "agency_timezone":"America/Los_Angeles", "agency_lang":"EN", "agency_phone":"(800) 201-4900"}}  
 
 # 500-series routes should be ST-branded
 #{"op":"update","match":{"class":"Route","shortName":"510"},"update":{"agency":"40"}}
