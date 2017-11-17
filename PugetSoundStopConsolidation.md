@@ -1,6 +1,10 @@
 #summary Puget Sound consolidated stops		 
  
-{{{		 
+{{{
+## test link fix
+1_99604         1_99605
+1_99913         1_99914	
+# normal consolidation	 
 1_280		3_15742		29_1079		 
 1_300		3_52843		 
 1_320		3_3886	        29_2909	 
