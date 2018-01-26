@@ -5,6 +5,9 @@
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
+# emergency fix move service from Bay A to Bay E
+{"op":"update","match":{"class":"Stop","id.id":"3046"},"update":{"id.id":"20163"}}
+
 
 # Change appropriate routes from PT to ST
 {"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"40"}}
