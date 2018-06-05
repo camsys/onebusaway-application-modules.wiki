@@ -1739,6 +1739,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"880" }}
 
 # Feed info
-{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"29"}
-
+#{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"29"}
+# update the agency id
+{"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "29"}}
 }}}
