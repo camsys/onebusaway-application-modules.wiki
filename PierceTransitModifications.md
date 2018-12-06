@@ -98,19 +98,12 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"1", "destination_id":"1" }}
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"2", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"3", "destination_id":"3" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"31", "origin_id":"4", "destination_id":"4" }}
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"2" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"3" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"1", "destination_id":"4" }}
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"1" }}
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"3" }}
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"2", "destination_id":"4" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"1" }}
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"2" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"3", "destination_id":"4" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"1" }}
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"2" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"32", "origin_id":"4", "destination_id":"3" }}
 
 # Add zone information to stops. Data comes from "PT- revised fare zones.xlsx" in Axosoft #2217
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"100"}, "update":{"zone_id":"3"}}
@@ -622,7 +615,6 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1566"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1569"}, "update":{"zone_id":"1"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"15709"}, "update":{"zone_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"1571"}, "update":{"zone_id":"4"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1572"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1573"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"15742"}, "update":{"zone_id":"1"}}
@@ -2296,11 +2288,8 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"6160"}, "update":{"zone_id":"1"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"6162"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"62"}, "update":{"zone_id":"3"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"6220"}, "update":{"zone_id":"4"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"6229"}, "update":{"zone_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"623"}, "update":{"zone_id":"4"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"6234"}, "update":{"zone_id":"3"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"624"}, "update":{"zone_id":"4"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"6258"}, "update":{"zone_id":"1"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"6266"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"63"}, "update":{"zone_id":"3"}}
