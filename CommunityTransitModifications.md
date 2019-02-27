@@ -6,8 +6,8 @@
 {"op":"add","obj":{"file":"agency.txt", "agency_id":"40", "agency_name":"Sound Transit", "agency_url":"http://www.soundtransit.org", "agency_timezone":"America/Los_Angeles", "agency_lang":"EN", "agency_phone":"(800) 201-4900"}}  
 
 # Bug: Move Airport Bay 2 closer to Departures Road
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"13215"}, "update":{"stop_lat":"47.441730"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"13215"}, "update":{"stop_lon":"-122.299271"}}
+{"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lat":"47.441730"}}
+{"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lon":"-122.299271"}}
 
 # 500-series routes should be ST-branded
 {"op":"update","match":{"class":"Route","shortName":"510"},"update":{"agency":"40"}}
