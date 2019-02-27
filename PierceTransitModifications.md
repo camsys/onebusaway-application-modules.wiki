@@ -8,6 +8,9 @@
 # emergency fix move service from Bay A to Bay E
 {"op":"update", "match":{"file":"stop_times.txt", "stop_id":"3046"}, "update":{"stop_id":"20163"}}
 
+# Bug: Move Airport Bay 2 closer to Departures Road
+{"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lat":"47.441730"}}
+{"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lon":"-122.299271"}}
 
 # Change appropriate routes from PT to ST
 {"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"40"}}
