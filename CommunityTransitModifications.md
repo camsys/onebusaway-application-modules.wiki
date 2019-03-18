@@ -1641,15 +1641,17 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"222" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"222" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"222" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"227" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"227" }}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"227" }}
+# merged bundle 20190318 has route_id obfuscated
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"227" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"227" }}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"227" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"230" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"230" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"230" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"240" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"240" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"240" }}
+# merged bundle 20190318 has route_id obfuscated
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"247" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"247" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"247" }}
