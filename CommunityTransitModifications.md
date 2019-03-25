@@ -1641,20 +1641,18 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"222" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"222" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"222" }}
-# merged bundle 20190318 has route_id obfuscated
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"227" }}
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"227" }}
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"227" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"227" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"227" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"227" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"230" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"230" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"230" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"240" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"240" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"240" }}
-# merged bundle 20190318 has route_id obfuscated
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"247" }}
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"247" }}
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"247" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"247" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"247" }}
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"247" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"270" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"2", "route_id":"270" }}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"270" }}
@@ -1741,7 +1739,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"3", "route_id":"880" }}
 
 # Feed info
-{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"29"}
+#{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"29"}
 # update the agency id -- sometimes CT gives us a feed_info.txt -- sometimes the don't
-#{"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "29"}}
+{"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "29"}}
 }}}
