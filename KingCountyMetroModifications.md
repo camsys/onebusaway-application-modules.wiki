@@ -37,7 +37,7 @@
 {"op":"update","match":{"class":"Route","shortName":"545"},"update":{"longName":"Redmond - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"550"},"update":{"longName":"Bellevue - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"554"},"update":{"longName":"Issaquah - Seattle"}}
-{"op":"update","match":{"class":"Route","shortName":"540"},"update":{"longName":"Kirkland - University District"}}
+#{"op":"update","match":{"class":"Route","shortName":"540"},"update":{"longName":"Kirkland - University District"}}
 {"op":"update","match":{"class":"Route","shortName":"542"},"update":{"longName":"Redmond - University District"}}
 {"op":"update","match":{"class":"Route","shortName":"555"},"update":{"longName":"Issaquah - Northgate"}}
 {"op":"update","match":{"class":"Route","shortName":"556"},"update":{"longName":"Issaquah - Northgate"}}
