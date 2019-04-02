@@ -1547,11 +1547,11 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"877"}, "update":{"zone_id":"2"}}
 
 # Add fare attributes
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.25", "youth_price":"1.5", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"2", "price":"4.25", "youth_price":"3.0", "senior_price":"2.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"3", "price":"5.5", "youth_price":"4.0", "senior_price":"2.5", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"401", "price":"2.75", "youth_price":"1.5", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
-{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"402", "price":"3.75", "youth_price":"2.75", "senior_price":"1.75", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"1", "price":"2.25", "youth_price":"1.5", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "agency_id":"29", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"2", "price":"4.25", "youth_price":"3.0", "senior_price":"2.0", "currency_type":"USD", "payment_method":"0", "agency_id":"29", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"3", "price":"5.5", "youth_price":"4.0", "senior_price":"2.5", "currency_type":"USD", "payment_method":"0", "agency_id":"29", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"401", "price":"2.75", "youth_price":"1.5", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "agency_id":"29", "transfers":"" }}
+{"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"402", "price":"3.75", "youth_price":"2.75", "senior_price":"1.75", "currency_type":"USD", "payment_method":"0", "agency_id":"29", "transfers":"" }}
 
 # Add zone fare rules - CT
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "origin_id":"1", "destination_id":"1" }}
