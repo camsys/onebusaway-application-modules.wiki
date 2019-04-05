@@ -6,7 +6,7 @@
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
 # emergency fix move service from Bay A to Bay E
-{"op":"update", "match":{"file":"stop_times.txt", "stop_id":"3046"}, "update":{"stop_id":"20163"}}
+#{"op":"update", "match":{"file":"stop_times.txt", "stop_id":"3046"}, "update":{"stop_id":"20163"}}
 
 # Bug: Move Airport Bay 2 closer to Departures Road
 {"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lat":"47.441730"}}
