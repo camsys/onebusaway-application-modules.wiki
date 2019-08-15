@@ -3,8 +3,8 @@
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
-# fix route names
-{"op":"update","match":{"class":"Route","id.id":"TLINK"},"update":{"longName":"Tacoma Link light rail"}}
+# fix route names. TLINK modification is temporarily removed to test changes 8/15/19
+#{"op":"update","match":{"class":"Route","id.id":"TLINK"},"update":{"longName":"Tacoma Link light rail"}}
 {"op":"update","match":{"class":"Route","id.id":"SNDR_TL"},"update":{"longName":"Sounder Lakewood - Seattle"}}
 {"op":"update","match":{"class":"Route","id.id":"SNDR_EV"},"update":{"longName":"Sounder Everett - Seattle"}}
 
