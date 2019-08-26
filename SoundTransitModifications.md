@@ -59,6 +59,6 @@
 
 
 # Temporary edits to Takoma Link for testing purposes 8/13/19
-{"op":"update","match":{"class":"Route","longName":"Tacoma Link light rail"},"update":{"shortName":"Link Orange Line","longName":"Tacoma Dome – Theater District","type":0,"desc":"Tacoma Link provides service through downtown Tacoma 7 days a week","color":"FFA500","textColor":"FFFFFF"}}
+#{"op":"update","match":{"class":"Route","longName":"Tacoma Link light rail"},"update":{"shortName":"Link Orange Line","longName":"Tacoma Dome – Theater District","type":0,"desc":"Tacoma Link provides service through downtown Tacoma 7 days a week","color":"FFA500","textColor":"FFFFFF"}}
 
 }}}
