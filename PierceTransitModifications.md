@@ -13,6 +13,8 @@
 {"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lon":"-122.299271"}}
 
 # Change appropriate routes from PT to ST
+{"op":"update","match":{"class":"Route","shortName":"540"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"541"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"574"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"577"},"update":{"agency":"40"}}
@@ -2596,10 +2598,6 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"997"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"998"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"999"}, "update":{"zone_id":"3"}}
-
-These routes belong to Agency 540
-{"op":"update","match":{"class":"Route","shortName":"540"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"541"},"update":{"agency":"40"}}
 
 # trip no longer serves last few stops
 #{"op":"trim_trip", "match":{"file":"trips.txt", "trip_headsign":"Olympia Via Lakewood"}, "from_stop_id":"6220"}
