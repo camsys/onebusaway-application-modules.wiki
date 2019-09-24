@@ -12,7 +12,9 @@
 {"op":"update","match":{"class":"Route","shortName":"513"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"532"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"535"},"update":{"agency":"40"}}
-{"op":"update","match":{"class":"Route","shortName":"540"},"update":{"agency":"40"}}
+
+# This route was handed over to Pierce
+{"op":"remove","match":{"class":"Route","shortName":"540"}}
 
   
 {"op":"update","match":{"class":"Route","shortName":"701"},"update":{"shortName":"Swift"}}
