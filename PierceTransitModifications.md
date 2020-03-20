@@ -15,6 +15,7 @@
 # Change appropriate routes from PT to ST
 {"op":"update","match":{"class":"Route","shortName":"540"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"541"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"544"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"566"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"574"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"577"},"update":{"agency":"40"}}
