@@ -7,7 +7,7 @@
 
 # Add fare rules
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"1" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"10" }}"
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"10" }}"
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"20", "route":"11" }}"
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"2" }}"
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"3" }}"
