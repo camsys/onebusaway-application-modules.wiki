@@ -16,7 +16,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"6" }}"
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"7" }}"
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"8" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"9" }}"
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"9" }}"
 
 # Feed info
 {"op":"update", "match":{"file":"feed_info.txt"}, "update":{"feed_id":"97"}}
