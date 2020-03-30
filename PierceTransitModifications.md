@@ -68,7 +68,7 @@
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"1"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"10"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"100"}}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"102"}}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"102"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"11"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"13"}}
 # {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"14"}}
@@ -123,7 +123,7 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"101"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1010"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"10159"}, "update":{"zone_id":"3"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"102"}, "update":{"zone_id":"3"}}
+#{"op":"update", "match":{"file":"stops.txt", "stop_id":"102"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"10247"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"103"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1031"}, "update":{"zone_id":"3"}}
