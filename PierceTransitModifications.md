@@ -90,7 +90,7 @@
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"425"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"45"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"48"}}
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"497"}}
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"497"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"500"}}
 {"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"501"}}
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"1", "route_id":"51"}}
