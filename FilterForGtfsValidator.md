@@ -10,6 +10,7 @@ Wed
 Thu
 Fri
 America/New_York
+America/New_York
 Calculating
 #
 Hooray!
