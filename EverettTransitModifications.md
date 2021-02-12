@@ -1,22 +1,35 @@
 #summary Everett Transit GTFS Modifications
 
 {{{
+# Set Route Ids to standard ET RouteIds
+{"op":"update", "match":{"file":"route.txt", "route_id":"15"}, "update":{"route_id":"1"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"16"}, "update":{"route_id":"2"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"30"}, "update":{"route_id":"3"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"19"}, "update":{"route_id":"4"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"20"}, "update":{"route_id":"5"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"21"}, "update":{"route_id":"6"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"23"}, "update":{"route_id":"7"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"24"}, "update":{"route_id":"8"}}
+{"op":"update", "match":{"file":"route.txt", "route_id":"25"}, "update":{"route_id":"9"}}
+
 # Add fare attributes
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"10", "price":"1.0", "youth_price":"0.75", "senior_price":"0.25", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
+
+
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"20", "price":"2.25", "youth_price":"1.5", "senior_price":"1.0", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
 
 # Add fare rules
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"15" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"1" }}"
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"10" }}"
 #{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"20", "route":"11" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"16" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"30" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"19" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"20" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"21" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"23" }}"
-{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"24" }}"
-#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"25" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"2" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"3" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"4" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"5" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"6" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"7" }}"
+{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"8" }}"
+#{"op":"add","obj":{"file":"fare_rules.txt", "fare_id":"10", "route":"9" }}"
 
 # Feed info
 {"op":"update", "match":{"file":"feed_info.txt"}, "update":{"feed_id":"97"}}
