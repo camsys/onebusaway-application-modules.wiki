@@ -2,15 +2,15 @@
 
 {{{
 # Set Route Ids to standard ET RouteIds
-{"op":"update", "match":{"file":"route.txt", "route_id":"15"}, "update":{"route_id":"1"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"16"}, "update":{"route_id":"2"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"30"}, "update":{"route_id":"3"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"19"}, "update":{"route_id":"4"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"20"}, "update":{"route_id":"5"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"21"}, "update":{"route_id":"6"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"23"}, "update":{"route_id":"7"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"24"}, "update":{"route_id":"8"}}
-{"op":"update", "match":{"file":"route.txt", "route_id":"25"}, "update":{"route_id":"9"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"15"}, "update":{"route_id":"1"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"16"}, "update":{"route_id":"2"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"30"}, "update":{"route_id":"3"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"19"}, "update":{"route_id":"4"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"20"}, "update":{"route_id":"5"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"21"}, "update":{"route_id":"6"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"23"}, "update":{"route_id":"7"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"24"}, "update":{"route_id":"8"}}
+{"op":"update", "match":{"file":"routes.txt", "route_id":"25"}, "update":{"route_id":"9"}}
 
 # Add fare attributes
 {"op":"add","obj":{"file":"fare_attributes.txt", "fare_id":"10", "price":"1.0", "youth_price":"0.75", "senior_price":"0.25", "currency_type":"USD", "payment_method":"0", "transfers":"" }}
