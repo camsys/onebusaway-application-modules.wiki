@@ -38,6 +38,13 @@
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043598"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043685"}}
 {"op":"remove","match":{"class":"trip", "id.id":"1500R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1504R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1510R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1511R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1512R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1515R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1521R"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1525R"}}
 
 
 # Fare attributes
