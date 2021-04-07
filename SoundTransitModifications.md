@@ -37,6 +37,7 @@
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043891"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043598"}}
 #{"op":"remove","match":{"class":"StopTime","trip.id.id":"15043685"}}
+{"op":"remove","match":{"class":"trip", "id.id":"1500R"}}
 
 
 # Fare attributes
