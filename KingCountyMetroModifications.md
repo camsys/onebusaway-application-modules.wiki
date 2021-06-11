@@ -248,8 +248,8 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"56159"},update:{"stop_name":"Othello Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"56173"},update:{"stop_name":"Rainier Beach Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"565"},update:{"stop_name":"University St Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"621"},update:{"stop_name":"Int'l Dist"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"623"},update:{"stop_name":"Int'l Dist"}}
+{"op":"update", "match":{"file":"stops.txt", "stop_id":"621"},update:{"stop_name":"Int'l Dist/Chinatown Station"}}
+{"op":"update", "match":{"file":"stops.txt", "stop_id":"623"},update:{"stop_name":"Int'l Dist/Chinatown Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"990001"},update:{"stop_name":"U District Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"990002"},update:{"stop_name":"U District Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"990003"},update:{"stop_name":"Roosevelt  Station"}}
@@ -272,4 +272,5 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"99905"},update:{"stop_name":"Tukwila Int'l Blvd Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"99913"},update:{"stop_name":"Angle Lake Station"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"99914"},update:{"stop_name":"Angle Lake Station"}}
+
 }}}
