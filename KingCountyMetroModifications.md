@@ -5,7 +5,7 @@
 {{{
 
 
-{"op":"remove","match":{"class":"Route", "id.id":"100479"}}
+#{"op":"remove","match":{"class":"Route", "id.id":"100479"}}
 
 
 # add back stop 1020
