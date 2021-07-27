@@ -71,6 +71,8 @@
 
 
 #changing LLR stops agencies to KCM
+{"op": "add", "obj": {"file": "agency.txt", "agency_id": "1", "agency_name": "Metro Transit", "agency_url": "http://metro.kingcounty.gov", "agency_timezone": "America/Los_Angeles", "agency_lang": "en"}}
+{"op": "update", "match": {"file": "stops.txt"}, "add": {"agency_id": "40"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1108"}, "update":{"agency_id":"1"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1121"}, "update":{"agency_id":"1"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"455"}, "update":{"agency_id":"1"}}
