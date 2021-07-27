@@ -69,46 +69,4 @@
 # Temporary edits to Takoma Link for testing purposes 8/13/19
 #{"op":"update","match":{"class":"Route","longName":"Tacoma Link light rail"},"update":{"shortName":"Link Orange Line","longName":"Tacoma Dome – Theater District","type":0,"desc":"Tacoma Link provides service through downtown Tacoma 7 days a week","color":"FFA500","textColor":"FFFFFF"}}
 
-
-#changing LLR stops agencies to KCM
-{"op": "add", "obj": {"file": "agency.txt", "agency_id": "1", "agency_name": "Metro Transit", "agency_url": "http://metro.kingcounty.gov", "agency_timezone": "America/Los_Angeles", "agency_lang": "en"}}
-{"op": "update", "match": {"file": "stops.txt"}, "add": {"agency_id": "40"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"1108"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"1121"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"455"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"501"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"532"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55578"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55656"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55778"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55860"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55949"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"56039"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"56159"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"56173"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"565"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"621"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"623"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990001"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990002"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990003"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990004"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990005"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990006"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99101"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99111"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99121"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99240"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99256"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99260"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99603"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99604"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99605"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99610"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99900"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99903"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99904"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99905"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99913"}, "update":{"agency_id":"1"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99914"}, "update":{"agency_id":"1"}}
 }}}
