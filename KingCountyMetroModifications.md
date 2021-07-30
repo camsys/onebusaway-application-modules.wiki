@@ -233,85 +233,47 @@
 {"op": "transform", "class":"org.onebusaway.gtfs_transformer.updates.EnsureStopTimesIncreaseUpdateStrategy"}
 {"op": "transform", "class":"org.onebusaway.gtfs_transformer.updates.LocalVsExpressUpdateStrategy"}
 
-# Link Stop Name Updates
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"1108"},update:{"stop_name":"Westlake Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"1121"},update:{"stop_name":"Westlake Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"455"},update:{"stop_name":"University St Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"501"},update:{"stop_name":"Pioneer Square Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"532"},update:{"stop_name":"Pioneer Square Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55578"},update:{"stop_name":"Rainier Beach Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55656"},update:{"stop_name":"Othello Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55778"},update:{"stop_name":"Columbia City Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55860"},update:{"stop_name":"Mount Baker Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"55949"},update:{"stop_name":"Mount Baker Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"56039"},update:{"stop_name":"Columbia City Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"56159"},update:{"stop_name":"Othello Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"56173"},update:{"stop_name":"Rainier Beach Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"565"},update:{"stop_name":"University St Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"621"},update:{"stop_name":"Int'l Dist/Chinatown Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"623"},update:{"stop_name":"Int'l Dist/Chinatown Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990001"},update:{"stop_name":"U District Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990002"},update:{"stop_name":"U District Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990003"},update:{"stop_name":"Roosevelt  Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990004"},update:{"stop_name":"Roosevelt  Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990005"},update:{"stop_name":"Northgate Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"990006"},update:{"stop_name":"Northgate Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99101"},update:{"stop_name":"Stadium Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99111"},update:{"stop_name":"SODO Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99121"},update:{"stop_name":"Beacon Hill Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99240"},update:{"stop_name":"Beacon Hill Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99256"},update:{"stop_name":"SODO Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99260"},update:{"stop_name":"Stadium Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99603"},update:{"stop_name":"Capitol Hill Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99604"},update:{"stop_name":"Univ of Washington Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99605"},update:{"stop_name":"Univ of Washington Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99610"},update:{"stop_name":"Capitol Hill Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99900"},update:{"stop_name":"Tukwila Int'l Blvd Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99903"},update:{"stop_name":"SeaTac Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99904"},update:{"stop_name":"SeaTac Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99905"},update:{"stop_name":"Tukwila Int'l Blvd Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99913"},update:{"stop_name":"Angle Lake Station"}}
-{"op":"update", "match":{"file":"stops.txt", "stop_id":"99914"},update:{"stop_name":"Angle Lake Station"}}
-
-
 # Adding in Link stops to support OTP consistancy
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "1108", "stop_name": "Westlake Station", "stop_lat": "47.611450", "stop_lon": "-122.337532", "stop_code": "C03-T1", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "1121", "stop_name": "Westlake Station", "stop_lat": "47.611759", "stop_lon": "-122.335785", "stop_code": "C03-T2", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "455", "stop_name": "University St Station", "stop_lat": "47.607246", "stop_lon": "-122.335754", "stop_code": "C05-T1", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "501", "stop_name": "Pioneer Square Station", "stop_lat": "47.602139", "stop_lon": "-122.331055", "stop_code": "C07-T1", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "532", "stop_name": "Pioneer Square Station", "stop_lat": "47.603199", "stop_lon": "-122.331581", "stop_code": "C07-T2", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55578", "stop_name": "Rainier Beach Station", "stop_lat": "47.522953", "stop_lon": "-122.279083", "stop_code": "C29-T2", "stop_desc": "", "zone_id": "78", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55656", "stop_name": "Othello Station", "stop_lat": "47.538502", "stop_lon": "-122.281693", "stop_code": "C27-T2", "stop_desc": "", "zone_id": "77", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55778", "stop_name": "Columbia City Station", "stop_lat": "47.560280", "stop_lon": "-122.292892", "stop_code": "C25-T2", "stop_desc": "", "zone_id": "76", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55860", "stop_name": "Mount Baker Station", "stop_lat": "47.576992", "stop_lon": "-122.297867", "stop_code": "C23-T2", "stop_desc": "", "zone_id": "75", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55949", "stop_name": "Mount Baker Station", "stop_lat": "47.576439", "stop_lon": "-122.297737", "stop_code": "C23-T1", "stop_desc": "", "zone_id": "75", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "56039", "stop_name": "Columbia City Station", "stop_lat": "47.559025", "stop_lon": "-122.292389", "stop_code": "C25-T1", "stop_desc": "", "zone_id": "76", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "56159", "stop_name": "Othello Station", "stop_lat": "47.537529", "stop_lon": "-122.281471", "stop_code": "C27-T1", "stop_desc": "", "zone_id": "77", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "56173", "stop_name": "Rainier Beach Station", "stop_lat": "47.522266", "stop_lon": "-122.279587", "stop_code": "C29-T1", "stop_desc": "", "zone_id": "78", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "565", "stop_name": "University St Station", "stop_lat": "47.608246", "stop_lon": "-122.336166", "stop_code": "C05-T2", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "621", "stop_name": "Int'l Dist/Chinatown Station", "stop_lat": "47.598438", "stop_lon": "-122.327820", "stop_code": "C09-T2", "stop_desc": "", "zone_id": "71", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "623", "stop_name": "Int'l Dist/Chinatown Station", "stop_lat": "47.597660", "stop_lon": "-122.328217", "stop_code": "C09-T1", "stop_desc": "", "zone_id": "71", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990001", "stop_name": "U District Station", "stop_lat": "47.660301", "stop_lon": "-122.314132", "stop_code": "N07-T1", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990002", "stop_name": "U District Station", "stop_lat": "47.660301", "stop_lon": "-122.314132", "stop_code": "N07-T2", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990003", "stop_name": "Roosevelt  Station", "stop_lat": "47.676595", "stop_lon": "-122.315976", "stop_code": "N09-T1", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990004", "stop_name": "Roosevelt  Station", "stop_lat": "47.676595", "stop_lon": "-122.315976", "stop_code": "N09-T2", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990005", "stop_name": "Northgate Station", "stop_lat": "47.703028", "stop_lon": "-122.328290", "stop_code": "N11-T1", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990006", "stop_name": "Northgate Station", "stop_lat": "47.703028", "stop_lon": "-122.328290", "stop_code": "N11-T2", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99101", "stop_name": "Stadium Station", "stop_lat": "47.591824", "stop_lon": "-122.327354", "stop_code": "C13-T1", "stop_desc": "", "zone_id": "72", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99111", "stop_name": "SODO Station", "stop_lat": "47.579952", "stop_lon": "-122.327522", "stop_code": "C15-T1", "stop_desc": "", "zone_id": "73", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99121", "stop_name": "Beacon Hill Station", "stop_lat": "47.579124", "stop_lon": "-122.311279", "stop_code": "C19-T1", "stop_desc": "", "zone_id": "74", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99240", "stop_name": "Beacon Hill Station", "stop_lat": "47.579678", "stop_lon": "-122.311401", "stop_code": "C19-T2", "stop_desc": "", "zone_id": "74", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99256", "stop_name": "SODO Station", "stop_lat": "47.580589", "stop_lon": "-122.327263", "stop_code": "C15-T2", "stop_desc": "", "zone_id": "73", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99260", "stop_name": "Stadium Station", "stop_lat": "47.592285", "stop_lon": "-122.326988", "stop_code": "C13-T2", "stop_desc": "", "zone_id": "72", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99603", "stop_name": "Capitol Hill Station", "stop_lat": "47.619621", "stop_lon": "-122.320038", "stop_code": "N03-T2", "stop_desc": "", "zone_id": "82", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99604", "stop_name": "Univ of Washington Station", "stop_lat": "47.649704", "stop_lon": "-122.303955", "stop_code": "N05-T1", "stop_desc": "", "zone_id": "81", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99605", "stop_name": "Univ of Washington Station", "stop_lat": "47.649696", "stop_lon": "-122.303795", "stop_code": "N05-T2", "stop_desc": "", "zone_id": "81", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99610", "stop_name": "Capitol Hill Station", "stop_lat": "47.619560", "stop_lon": "-122.320389", "stop_code": "N03-T1", "stop_desc": "", "zone_id": "82", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99900", "stop_name": "Tukwila Int'l Blvd Station", "stop_lat": "47.464272", "stop_lon": "-122.288399", "stop_code": "C35-T1", "stop_desc": "", "zone_id": "79", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99903", "stop_name": "SeaTac/Airport Station", "stop_lat": "47.445053", "stop_lon": "-122.296692", "stop_code": "C37-T2", "stop_desc": "", "zone_id": "80", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99904", "stop_name": "SeaTac/Airport Station", "stop_lat": "47.444969", "stop_lon": "-122.297028", "stop_code": "C37-T1", "stop_desc": "", "zone_id": "80", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99905", "stop_name": "Tukwila Int'l Blvd Station", "stop_lat": "47.463924", "stop_lon": "-122.288002", "stop_code": "C35-T2", "stop_desc": "", "zone_id": "79", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99913", "stop_name": "Angle Lake Station", "stop_lat": "47.423122", "stop_lon": "-122.297615", "stop_code": "S01-T1", "stop_desc": "", "zone_id": "24", "stop_timezone": "America/Los_Angeles"}}
-{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99914", "stop_name": "Angle Lake Station", "stop_lat": "47.422154", "stop_lon": "-122.297958", "stop_code": "S01-T2", "stop_desc": "", "zone_id": "83", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "1108", "stop_name": "Westlake Station", "stop_lat": "47.611450", "stop_lon": "-122.337532", "stop_code": "1108", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "1121", "stop_name": "Westlake Station", "stop_lat": "47.611759", "stop_lon": "-122.335785", "stop_code": "1121", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "455", "stop_name": "University St Station", "stop_lat": "47.607246", "stop_lon": "-122.335754", "stop_code": "455", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "501", "stop_name": "Pioneer Square Station", "stop_lat": "47.602139", "stop_lon": "-122.331055", "stop_code": "501", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "532", "stop_name": "Pioneer Square Station", "stop_lat": "47.603199", "stop_lon": "-122.331581", "stop_code": "532", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55578", "stop_name": "Rainier Beach Station", "stop_lat": "47.522953", "stop_lon": "-122.279083", "stop_code": "55578", "stop_desc": "", "zone_id": "78", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55656", "stop_name": "Othello Station", "stop_lat": "47.538502", "stop_lon": "-122.281693", "stop_code": "55656", "stop_desc": "", "zone_id": "77", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55778", "stop_name": "Columbia City Station", "stop_lat": "47.560280", "stop_lon": "-122.292892", "stop_code": "55778", "stop_desc": "", "zone_id": "76", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55860", "stop_name": "Mount Baker Station", "stop_lat": "47.576992", "stop_lon": "-122.297867", "stop_code": "55860", "stop_desc": "", "zone_id": "75", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "55949", "stop_name": "Mount Baker Station", "stop_lat": "47.576439", "stop_lon": "-122.297737", "stop_code": "55949", "stop_desc": "", "zone_id": "75", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "56039", "stop_name": "Columbia City Station", "stop_lat": "47.559025", "stop_lon": "-122.292389", "stop_code": "56039", "stop_desc": "", "zone_id": "76", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "56159", "stop_name": "Othello Station", "stop_lat": "47.537529", "stop_lon": "-122.281471", "stop_code": "56159", "stop_desc": "", "zone_id": "77", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "56173", "stop_name": "Rainier Beach Station", "stop_lat": "47.522266", "stop_lon": "-122.279587", "stop_code": "56173", "stop_desc": "", "zone_id": "78", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "565", "stop_name": "University St Station", "stop_lat": "47.608246", "stop_lon": "-122.336166", "stop_code": "565", "stop_desc": "", "zone_id": "21", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "621", "stop_name": "Int'l Dist/Chinatown Station", "stop_lat": "47.598438", "stop_lon": "-122.327820", "stop_code": "621", "stop_desc": "", "zone_id": "71", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "623", "stop_name": "Int'l Dist/Chinatown Station", "stop_lat": "47.597660", "stop_lon": "-122.328217", "stop_code": "623", "stop_desc": "", "zone_id": "71", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990001", "stop_name": "U District Station", "stop_lat": "47.660301", "stop_lon": "-122.314132", "stop_code": "990001", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990002", "stop_name": "U District Station", "stop_lat": "47.660301", "stop_lon": "-122.314132", "stop_code": "990002", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990003", "stop_name": "Roosevelt  Station", "stop_lat": "47.676595", "stop_lon": "-122.315976", "stop_code": "990003", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990004", "stop_name": "Roosevelt  Station", "stop_lat": "47.676595", "stop_lon": "-122.315976", "stop_code": "990004", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990005", "stop_name": "Northgate Station", "stop_lat": "47.703028", "stop_lon": "-122.328290", "stop_code": "990005", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "990006", "stop_name": "Northgate Station", "stop_lat": "47.703028", "stop_lon": "-122.328290", "stop_code": "990006", "stop_desc": "", "zone_id": "", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99101", "stop_name": "Stadium Station", "stop_lat": "47.591824", "stop_lon": "-122.327354", "stop_code": "99101", "stop_desc": "", "zone_id": "72", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99111", "stop_name": "SODO Station", "stop_lat": "47.579952", "stop_lon": "-122.327522", "stop_code": "99111", "stop_desc": "", "zone_id": "73", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99121", "stop_name": "Beacon Hill Station", "stop_lat": "47.579124", "stop_lon": "-122.311279", "stop_code": "99121", "stop_desc": "", "zone_id": "74", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99240", "stop_name": "Beacon Hill Station", "stop_lat": "47.579678", "stop_lon": "-122.311401", "stop_code": "99240", "stop_desc": "", "zone_id": "74", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99256", "stop_name": "SODO Station", "stop_lat": "47.580589", "stop_lon": "-122.327263", "stop_code": "99256", "stop_desc": "", "zone_id": "73", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99260", "stop_name": "Stadium Station", "stop_lat": "47.592285", "stop_lon": "-122.326988", "stop_code": "99260", "stop_desc": "", "zone_id": "72", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99603", "stop_name": "Capitol Hill Station", "stop_lat": "47.619621", "stop_lon": "-122.320038", "stop_code": "99603", "stop_desc": "", "zone_id": "82", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99604", "stop_name": "Univ of Washington Station", "stop_lat": "47.649704", "stop_lon": "-122.303955", "stop_code": "99604", "stop_desc": "", "zone_id": "81", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99605", "stop_name": "Univ of Washington Station", "stop_lat": "47.649696", "stop_lon": "-122.303795", "stop_code": "99605", "stop_desc": "", "zone_id": "81", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99610", "stop_name": "Capitol Hill Station", "stop_lat": "47.619560", "stop_lon": "-122.320389", "stop_code": "99610", "stop_desc": "", "zone_id": "82", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99900", "stop_name": "Tukwila Int'l Blvd Station", "stop_lat": "47.464272", "stop_lon": "-122.288399", "stop_code": "99900", "stop_desc": "", "zone_id": "79", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99903", "stop_name": "SeaTac/Airport Station", "stop_lat": "47.445053", "stop_lon": "-122.296692", "stop_code": "99903", "stop_desc": "", "zone_id": "80", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99904", "stop_name": "SeaTac/Airport Station", "stop_lat": "47.444969", "stop_lon": "-122.297028", "stop_code": "99904", "stop_desc": "", "zone_id": "80", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99905", "stop_name": "Tukwila Int'l Blvd Station", "stop_lat": "47.463924", "stop_lon": "-122.288002", "stop_code": "99905", "stop_desc": "", "zone_id": "79", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99913", "stop_name": "Angle Lake Station", "stop_lat": "47.423122", "stop_lon": "-122.297615", "stop_code": "99913", "stop_desc": "", "zone_id": "24", "stop_timezone": "America/Los_Angeles"}}
+{"op": "add", "obj": {"file": "stops.txt", "stop_id": "99914", "stop_name": "Angle Lake Station", "stop_lat": "47.422154", "stop_lon": "-122.297958", "stop_code": "99914", "stop_desc": "", "zone_id": "83", "stop_timezone": "America/Los_Angeles"}}
+
+
+
 
 }}}
