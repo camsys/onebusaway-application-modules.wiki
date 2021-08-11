@@ -3,7 +3,7 @@
 {{{
 
 #matching branded route colors
-{"op":"update","match":{"class":"Route","id.id":"m/.*/"},"update":{"route_color":"0E6CB5","route_text_color":"6EB540"}}
+#{"op":"update","match":{"class":"Route","id.id":"m/.*/"},"update":{"route_color":"0E6CB5","route_text_color":"6EB540"}}
 
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
