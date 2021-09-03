@@ -1,35 +1,6 @@
 #summary Community Transit GTFS Modifications
 
 {{{
-  
-#prenorthgate merge transforms till 11/02
-
-{"op":"update","match":{"class":"Route","id.id":"511_merged_1234581"},"update":{"id.id":"511"}}
-{"op":"update","match":{"class":"Route","id.id":"871_merged_1234577"},"update":{"id.id":"871"}}
-{"op":"update","match":{"class":"Route","id.id":"512_merged_1234578"},"update":{"id.id":"512"}}
-{"op":"update","match":{"class":"Route","id.id":"821_merged_1234583"},"update":{"id.id":"821"}}
-{"op":"update","match":{"class":"Route","id.id":"810_merged_1234579"},"update":{"id.id":"810"}}
-{"op":"update","match":{"class":"Route","id.id":"860_merged_1234580"},"update":{"id.id":"860"}}
-{"op":"update","match":{"class":"Route","id.id":"880_merged_1234576"},"update":{"id.id":"880"}}
-{"op":"update","match":{"class":"Route","id.id":"513_merged_1234582"},"update":{"id.id":"513"}}
-
-
-
-
-
-
-
-#Northgate merge transforms 11/02
-#
-#{"op":"update","match":{"class":"Route","id.id":"511_merged_1234589"},"update":{"id.id":"511"}}
-#{"op":"update","match":{"class":"Route","id.id":"871_merged_1234585"},"update":{"id.id":"871"}}
-#{"op":"update","match":{"class":"Route","id.id":"512_merged_1234586"},"update":{"id.id":"512"}}
-#{"op":"update","match":{"class":"Route","id.id":"821_merged_1234591"},"update":{"id.id":"821"}}
-#{"op":"update","match":{"class":"Route","id.id":"810_merged_1234587"},"update":{"id.id":"810"}}
-#{"op":"update","match":{"class":"Route","id.id":"860_merged_1234588"},"update":{"id.id":"860"}}
-#{"op":"update","match":{"class":"Route","id.id":"880_merged_1234584"},"update":{"id.id":"880"}}
-#{"op":"update","match":{"class":"Route","id.id":"513_merged_1234590"},"update":{"id.id":"513"}}
-
 
 # create ST agency
 {"op":"add","obj":{"file":"agency.txt", "agency_id":"40", "agency_name":"Sound Transit", "agency_url":"http://www.soundtransit.org", "agency_timezone":"America/Los_Angeles", "agency_lang":"EN", "agency_phone":"(800) 201-4900"}}  
