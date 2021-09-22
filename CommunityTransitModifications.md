@@ -14,6 +14,16 @@
 {"op":"update","match":{"class":"Route","shortName":"532"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"535"},"update":{"agency":"40"}}
 
+
+# upcoming is a tmp route, but should be ST-branded
+{"op":"update","match":{"class":"Route","shortName":"508-upcoming"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"510-upcoming"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"511-upcoming"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"512-upcoming"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"513-upcoming"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"532-upcoming"},"update":{"agency":"40"}}
+{"op":"update","match":{"class":"Route","shortName":"535-upcoming"},"update":{"agency":"40"}}
+
 # This route was handed over to Pierce
 {"op":"remove","match":{"class":"Route","shortName":"540"}}
 
