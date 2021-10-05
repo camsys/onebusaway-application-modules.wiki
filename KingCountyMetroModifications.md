@@ -4,6 +4,9 @@
 
 {{{
 
+#changing LOCAL trip short names
+{"op":"update", "match":{"file":"trips.txt", "trip_short_name":"LOCAL"}, "update":{"trip_short_name":""}}
+
 
 #{"op":"remove","match":{"class":"Route", "id.id":"100479"}}
 
