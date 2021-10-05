@@ -1,6 +1,12 @@
 #summary Everett Transit GTFS Modifications
 
 {{{
+
+# Edits for overly long route long names
+{"op":"update", "match":{"file":"routes.txt", "route_long_name":"43 S to Everett Station - N to College Station"}, "update":{"route_long_name":"Everett Station - College Station"}}
+{"op":"update", "match":{"file":"routes.txt", "route_long_name":"40 S to Mall Station - N to College Station"}, "update":{"route_long_name":"Mall Station - College Station"}}
+{"op":"update", "match":{"file":"routes.txt", "route_long_name":"40 N to College Station - S to Mall Station"}, "update":{"route_long_name":"College Station - Mall Station"}}
+
 # Set Route Ids to standard ET RouteIds
 {"op":"update", "match":{"file":"routes.txt", "route_id":"15"}, "update":{"route_id":"1"}}
 {"op":"update", "match":{"file":"routes.txt", "route_id":"16"}, "update":{"route_id":"2"}}
