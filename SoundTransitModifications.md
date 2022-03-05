@@ -3,10 +3,6 @@
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
-#bug fix on continuous_pickup and continuous_drop_off
-{"op":"add","match":{"class":"StopTime","continuousPickup":"1"}}
-{"op":"add","match":{"class":"StopTime","continuousDropOff":"1"}}
-
 # Adjust stop locations for the two Link Light Rail terminals at Sea-Tac airport
 {"op":"update","match":{"class":"Stop","id.id":"SeaNB"},"update":{"lat":47.4452965,"lon":-122.2968118}}
 {"op":"update","match":{"class":"Stop","id.id":"SeaSB"},"update":{"lat":47.4452911,"lon":-122.2969875}}
