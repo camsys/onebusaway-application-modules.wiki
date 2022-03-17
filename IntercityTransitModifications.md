@@ -4,6 +4,9 @@
 
 {{{
 
+#route id fix
+{"op":"update","match":{"class":"Agency","id":"IntercityTransit"},"update":{"class":"Agency","id":"19"}}
+
 #ICT branding colors
 #{"op":"update","match":{"class":"Route","id.id":"m/.*/"},"update":{"route_color":"002F87","route_text_color":"0A4F97"}}
 
