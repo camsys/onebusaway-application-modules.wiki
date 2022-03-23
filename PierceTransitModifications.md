@@ -2,6 +2,9 @@
 
 {{{
 
+#TEMPORARY: removing the 566
+{"op":"remove","match":{"class":"Route","id.id":"566"}}
+
 #matching branded route colors
 #{"op":"update","match":{"class":"Route","id.id":"m/.*/"},"update":{"route_color":"0E6CB5","route_text_color":"6EB540"}}
 
