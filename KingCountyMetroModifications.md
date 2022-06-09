@@ -7,6 +7,10 @@
 #changing LOCAL trip short names
 {"op":"update", "match":{"file":"trips.txt", "trip_short_name":"LOCAL"}, "update":{"trip_short_name":""}}
 
+# updating route url for streetcar
+{"op":"update", "match":{"class":"Route", "id.id":"100340"}, "update":{"url":"https://www.seattle.gov/transportation/getting-around/transit/streetcar"}}
+{"op":"update", "match":{"class":"Route", "id.id":"102638"}, "update":{"url":"https://www.seattle.gov/transportation/getting-around/transit/streetcar"}}
+
 
 #{"op":"remove","match":{"class":"Route", "id.id":"100479"}}
 
