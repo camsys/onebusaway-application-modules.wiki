@@ -1083,5 +1083,7 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_code":"2906"}, "update":{"stop_id":"35"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_code":"2325"}, "update":{"stop_id":"36"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_code":"1053"}, "update":{"stop_id":"92"}}
+# SAB added this 2022-10-05 to fix bundle build
+{"op":"update", "match":{"file":"stops.txt", "stop_code":"1172"}, "update":{"stop_id":"1172"}}
 
 }}}
