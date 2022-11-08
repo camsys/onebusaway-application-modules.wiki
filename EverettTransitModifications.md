@@ -40,6 +40,11 @@
 # Feed info
 {"op":"update", "match":{"file":"feed_info.txt"}, "update":{"feed_id":"97"}}
 
+# Update stop_code on three stops which are duplicated elsewhere
+{"op":"update", "match":{"file":"stops.txt", "stop_id":"30291"}, "update":{"stop_id":"22459999"}}
+{"op":"update", "match":{"file":"stops.txt", "stop_id":"872"}, "update":{"stop_id":"22609999"}}
+{"op":"update", "match":{"file":"stops.txt", "stop_id":"847"}, "update":{"stop_id":"36809999"}}
+
 # Update stop_id to prevent duplicates in next section
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"336"}, "update":{"stop_id":"33699999"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"640"}, "update":{"stop_id":"64099999"}}
