@@ -1,7 +1,7 @@
 {{{
 
 #unify name/url of ST
-{"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
+#{"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
 # Adjust stop locations for the two Link Light Rail terminals at Sea-Tac airport
 {"op":"update","match":{"class":"Stop","id.id":"SeaNB"},"update":{"lat":47.4452965,"lon":-122.2968118}}
@@ -50,7 +50,7 @@
 
 
 # Feed info
-{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"40"}
+#{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"40"}
 
 
 # Temporary edits to Takoma Link for testing purposes 8/13/19
