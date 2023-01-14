@@ -13,7 +13,7 @@
 {"op":"update","match":{"class":"Agency","id":"PierceTransit"},"update":{"class":"Agency","id":"3"}}
 
 #unify name/url of ST
-{"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"http://www.soundtransit.org","timezone":"America/Los_Angeles"}}
+{"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"https://www.soundtransit.org","timezone":"America/Los_Angeles"}}
 
 # emergency fix move service from Bay A to Bay E
 #{"op":"update", "match":{"file":"stop_times.txt", "stop_id":"3046"}, "update":{"stop_id":"20163"}}
