@@ -119,4 +119,6 @@
 {"op":"update","match":{"class":"Stop","id.id":"TL_THD"},"update":{"stop_url":"https://www.soundtransit.org/ride-with-us/stops-stations/40_TL_THD"}}
 {"op":"update","match":{"class":"Stop","id.id":"TL_US"},"update":{"stop_url":"https://www.soundtransit.org/ride-with-us/stops-stations/40_TL_US"}}
 
+{"op":"transform", "class":"org.onebusaway.gtfs_transformer.updates.RemoveRepeatedStopTimesInSameTripStrategy"}
+
 }}}
