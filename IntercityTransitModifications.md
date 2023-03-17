@@ -56,6 +56,6 @@
 # Feed info
 #{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"19"}
 # for merged feed
-#{"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "19"}} }}}
+{"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "19"}} }}}
 
 }}}
