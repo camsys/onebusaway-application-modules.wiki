@@ -3,7 +3,6 @@
 {{{
 
 # create ST agency
-{"op":"add","obj":{"file":"agency.txt", "agency_id":"40"}}
 {"op":"update","match":{"file":"agency.txt", "agency_id":"40"},"update":{"agency_name":"Sound Transit", "agency_url":"https://www.soundtransit.org", "agency_timezone":"America/Los_Angeles", "agency_lang":"en", "agency_phone":"1-888-889-6368", "agency_fare_url":"https://www.soundtransit.org/ride-with-us/how-to-pay/fares", "agency_email":"main@soundtransit.org"}}
 
 # 500-series routes should be ST-branded
