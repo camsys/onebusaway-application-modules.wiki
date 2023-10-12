@@ -1,6 +1,5 @@
 # busETA regional stop consolidation
 {{{
-1_stop_id 71_stop_id
 1_845 71_249
 1_905 71_250
 1_908 71_270
