@@ -6,6 +6,7 @@
 # Adjust stop locations for the two Link Light Rail terminals at Sea-Tac airport
 {"op":"update","match":{"class":"Stop","id.id":"SeaNB"},"update":{"lat":47.4452965,"lon":-122.2968118}}
 {"op":"update","match":{"class":"Stop","id.id":"SeaSB"},"update":{"lat":47.4452911,"lon":-122.2969875}}
+{"op":"update","match":{"class":"Stop","id.id":"455"},"update":{"code":"University St", "name":"Symphony"}}
 
 # custom additions by sheldonabrown
 # trip has both stoptimes and frequencies
