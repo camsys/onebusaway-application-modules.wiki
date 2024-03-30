@@ -2618,20 +2618,4 @@
 # Feed info
 #{"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"3"}
 {"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "3"}} }}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E09-T1", "stop_name":"South Bellevue", "stop_lat":47.586932, "stop_lon":-122.190604}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E09-T2", "stop_name":"South Bellevue", "stop_lat":47.586210, "stop_lon":-122.190201}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E11-T1", "stop_name":"East Main", "stop_lat":47.608403, "stop_lon":-122.191099}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E11-T2", "stop_name":"East Main", "stop_lat":47.607707, "stop_lon":-122.191202}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E15-T1", "stop_name":"Bellevue Downtown", "stop_lat":47.615183, "stop_lon":-122.191303}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E15-T2", "stop_name":"Bellevue Downtown", "stop_lat":47.615285, "stop_lon":-122.192531}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E19-T1", "stop_name":"Wilburton", "stop_lat":47.618229, "stop_lon":-122.183687}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E19-T2", "stop_name":"Wilburton", "stop_lat":47.617909, "stop_lon":-122.183806}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E21-T1", "stop_name":"Spring District", "stop_lat":47.623776, "stop_lon":-122.178239}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E21-T2", "stop_name":"Spring District", "stop_lat":47.623772, "stop_lon":-122.178901}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E23-T1", "stop_name":"BelRed", "stop_lat":47.624400, "stop_lon":-122.165224}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E23-T2", "stop_name":"BelRed", "stop_lat":47.624499, "stop_lon":-122.166364}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E25-T1", "stop_name":"Overlake Village", "stop_lat":47.636622, "stop_lon":-122.138361}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E25-T2", "stop_name":"Overlake Village", "stop_lat":47.636151, "stop_lon":-122.139236}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E27-T1", "stop_name":"Redmond Technology", "stop_lat":47.645199, "stop_lon":-122.133673}}
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"E27-T2", "stop_name":"Redmond Technology", "stop_lat":47.644424, "stop_lon":-122.133557}} 
 }}}
