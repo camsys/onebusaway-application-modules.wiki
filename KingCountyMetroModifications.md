@@ -43,6 +43,8 @@
 {"op":"update","match":{"class":"Route","shortName":"E Line"},"update":{"longName":"E-Line Rapid Ride"}}
 #{"op":"update","match":{"class":"Route","shortName":"F Line"},"update":{"url":"http://metro.kingcounty.gov/travel-options/bus/rapidride/f-line/"}}
 {"op":"update","match":{"class":"Route","shortName":"F Line"},"update":{"longName":"F-Line Rapid Ride"}}
+{"op":"update","match":{"class":"Route","shortName":"H Line"},"update":{"longName":"H-Line Rapid Ride"}}
+{"op":"update","match":{"class":"Route","shortName":"G Line"},"update":{"longName":"G-Line Rapid Ride"}}
 
 # Some ST Fixes
 {"op":"update","match":{"class":"Route","shortName":"522"},"update":{"longName":"Woodinville - Seattle"}}
