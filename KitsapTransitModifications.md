@@ -1,6 +1,7 @@
 # NTD id 20
 #"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"20"}
 {"op":"update","match":{"file":"feed_info.txt"}, "update":{"feed_id": "20"}}
+{"op":"update","match":{"file":"agency.txt"}, "update":{"agency_id": "20"}}
 
 
 ##setting shortname based on id
