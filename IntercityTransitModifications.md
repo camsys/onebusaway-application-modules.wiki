@@ -11,8 +11,8 @@
 #{"op":"update","match":{"class":"Route","id.id":"m/.*/"},"update":{"route_color":"002F87","route_text_color":"0A4F97"}}
 
 # Adjust stop locations
-#{"op":"update","match":{"class":"Stop","id.id":"316"},"update":{"lat":47.033928,"lon":-122.897534}}
-#{"op":"update","match":{"class":"Stop","id.id":"317"},"update":{"lat":47.033879,"lon":-122.899349}}
+#{"op":"update","match":{"class":"Stop","id.id":"316"},"update":{"lat":"47.033928","lon":"-122.897534"}}
+#{"op":"update","match":{"class":"Stop","id.id":"317"},"update":{"lat":"47.033879","lon":"-122.899349"}}
 
 # Fix the stop names - remove direction from name (ex. "[wb]")
 {"op":"update","match":{"class":"Stop"},"strings":{"name":{"\\s+\\[\\wb\\]\\s*$":""}}}
