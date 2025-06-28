@@ -65,10 +65,10 @@
 {"op":"update","match":{"class":"Frequency","trip.route.shortName":"LINK"},"update":{"labelOnly":2}}
 
 # Stop positions at the Aurora Village TC
-{"op":"update","match":{"class":"Stop","id.id":"16101"},"update":{"lat":47.774534,"lon":-122.341987}}
-{"op":"update","match":{"class":"Stop","id.id":"16102"},"update":{"lat":47.774536,"lon":-122.341401}}
-{"op":"update","match":{"class":"Stop","id.id":"16103"},"update":{"lat":47.774535,"lon":-122.340975}}
-{"op":"update","match":{"class":"Stop","id.id":"16104"},"update":{"lat":47.774421,"lon":-122.341991}}
+{"op":"update","match":{"class":"Stop","id.id":"16101"},"update":{"lat":"47.774534","lon":"-122.341987"}}
+{"op":"update","match":{"class":"Stop","id.id":"16102"},"update":{"lat":"47.774536","lon":"-122.341401"}}
+{"op":"update","match":{"class":"Stop","id.id":"16103"},"update":{"lat":"47.774535","lon":"-122.340975"}}
+{"op":"update","match":{"class":"Stop","id.id":"16104"},"update":{"lat":"47.774421","lon":"-122.341991"}}
 
 
 # Add a few new pattern pairs to fix interlined routes
