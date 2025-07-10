@@ -22,6 +22,20 @@
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"https://www.soundtransit.org","timezone":"America/Los_Angeles","agency_lang":"en","agency_phone":"1-888-889-6368","agency_fare_url":"https://www.soundtransit.org/ride-with-us/how-to-pay/fares","agency_email":"main@soundtransit.org"}}
 
+#remove incorrect stopcodes
+{"op":"update","match":{"class":"Stop","id.id":"093318c0-df32-4c55-8651-d810e5140ab4"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"2d7ec31c-c638-4285-bc8a-8295514f5d94"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"3d69c363-f985-43cc-96e6-7267f36ba551"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"4518a1a8-7443-4abb-9c74-ac27eb2ce466"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"702dc199-6431-4873-b587-121bee8de3e2"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"870065ac-0569-4b9e-9f83-bce3678fe2b9"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"904eb03f-ad1c-4c30-b405-b1f733063dac"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"a9e1e049-d2c5-4133-9a57-97cda8e8d0af"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"ab6b705a-7233-4328-b35c-70267ee2b1b8"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"b06b40da-dd10-4b4d-be57-4682104556f7"},"update":{"stop_code":""}}
+{"op":"update","match":{"class":"Stop","id.id":"b6229b9a-e81a-4cc6-8251-88a8a1bb5428"},"update":{"stop_code":""}}
+
+
 # add back stop 380
 #{"op":"remove","match":{"class":"Stop", "id.id":"380"}}
 #{"op":"add", "obj":{"file":"stops.txt", "stop_id":"380", "stop_code":"", "stop_name":"2 AVE EXT S & S WASHINGTON ST", "stop_desc":"", "stop_lat":47.6004562, "stop_lon":-122.330948, "zone_id":"21", "stop_url":"", "location_type":"","parent_station":"","stop_timezone":"America/Los_Angeles"}}
