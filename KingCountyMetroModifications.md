@@ -7,10 +7,6 @@
 #changing LOCAL trip short names
 {"op":"update", "match":{"file":"trips.txt", "trip_short_name":"LOCAL"}, "update":{"trip_short_name":""}}
 
-# add back stop 1020
-{"op":"add", "obj":{"file":"stops.txt", "stop_id":"1020", "stop_code":"", "stop_name":"Howell St & Yale Ave", "stop_desc":"", "stop_lat":"47.6176262", "stop_lon":"-122.329407", "zone_id":"21", "stop_url":"", "location_type":"","parent_station":"","stop_timezone":"America/Los_Angeles"}}
-
-
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"https://www.soundtransit.org","timezone":"America/Los_Angeles","agency_lang":"en","agency_phone":"1-888-889-6368","agency_fare_url":"https://www.soundtransit.org/ride-with-us/how-to-pay/fares","agency_email":"main@soundtransit.org"}}
 
@@ -56,8 +52,6 @@
 
 # Feed info
 {"op":"transform", "class":"org.onebusaway.gtfs_transformer.impl.FeedInfoFromAgencyStrategy", "agency_id":"1"}
-
-{"op":"update","match":{"class":"Route","shortName":"Link light rail"},"update":{"shortName":"Link","longName":"Link light rail"}}
 
 # KCM Suite Testing
 #{"op": "transform", "class":"org.onebusaway.gtfs_transformer.updates.RemoveMergedTripsStrategy"}
