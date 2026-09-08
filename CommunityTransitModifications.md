@@ -14,30 +14,6 @@
 {"op":"update","match":{"class":"Route","shortName":"532"},"update":{"agency":"40"}}
 {"op":"update","match":{"class":"Route","shortName":"535"},"update":{"agency":"40"}}
 
-
-# past is a tmp route, but should be ST-branded
-#{"op":"update","match":{"class":"Route","shortName":"508-past"},"update":{"agency":"40"}}
-#{"op":"update","match":{"class":"Route","shortName":"510-past"},"update":{"agency":"40"}}
-#{"op":"update","match":{"class":"Route","shortName":"511-past"},"update":{"agency":"40"}}
-#{"op":"update","match":{"class":"Route","shortName":"512-past"},"update":{"agency":"40"}}
-#{"op":"update","match":{"class":"Route","shortName":"513-past"},"update":{"agency":"40"}}
-#{"op":"update","match":{"class":"Route","shortName":"532-past"},"update":{"agency":"40"}}
-#{"op":"update","match":{"class":"Route","shortName":"535-past"},"update":{"agency":"40"}}
-
-# This route was handed over to Pierce
-{"op":"remove","match":{"class":"Route","shortName":"540"}}
-
-  
-{"op":"update","match":{"class":"Route","shortName":"701"},"update":{"shortName":"Swift"}}
-{"op":"update","match":{"class":"Route","shortName":"512"},"update":{"longName":"Everett - Northgate Station"}}
-{"op":"update","match":{"class":"Route","shortName":"513"},"update":{"longName":"Seaway Transit Ctr - Northgate Station"}}
-{"op":"update","match":{"class":"Route","shortName":"510"},"update":{"longName":"Everett - Seattle"}}
-{"op":"update","match":{"class":"Route","shortName":"511"},"update":{"longName":"Ash Way - Northgate Station"}}
-{"op":"update","match":{"class":"Route","shortName":"532"},"update":{"longName":"Everett - Bellevue"}}
-{"op":"update","match":{"class":"Route","shortName":"535"},"update":{"longName":"Lynnwood - Bellevue"}}
-{"op":"update","match":{"class":"Route","shortName":"540"},"update":{"longName":"Kirkland - University District"}}
-
-
 # Add zone information to stops. Data comes from "CT- revised fare zones.xlsx" in Axosoft #2217
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"1"}, "update":{"zone_id":"2a"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"10"}, "update":{"zone_id":"2a"}}
