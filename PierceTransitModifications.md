@@ -2,21 +2,12 @@
 
 {{{
 
-#TEMPORARY: removing the 566
-{"op":"remove","match":{"class":"Route","id.id":"566"}}
-
-#matching branded route colors
-#{"op":"update","match":{"class":"Route","id.id":"m/.*/"},"update":{"route_color":"0E6CB5","route_text_color":"6EB540"}}
-
 #update id of ST & PT
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","id":"40"}}
 {"op":"update","match":{"class":"Agency","id":"1"},"update":{"class":"Agency","id":"3"}}
 
 #unify name/url of ST
 {"op":"update","match":{"class":"Agency","id":"40"},"update":{"class":"Agency","name":"Sound Transit","url":"https://www.soundtransit.org","timezone":"America/Los_Angeles"}}
-
-# emergency fix move service from Bay A to Bay E
-#{"op":"update", "match":{"file":"stop_times.txt", "stop_id":"3046"}, "update":{"stop_id":"20163"}}
 
 # Bug: Move Airport Bay 2 closer to Departures Road
 {"op":"update", "match":{"class":"Stop", "id.id":"13215"}, "update":{"lat":"47.441730"}}
@@ -40,26 +31,18 @@
 
 # fixup route names
 {"op":"update","match":{"class":"Route","shortName":"560"},"update":{"longName":"Bellevue - Sea-Tac - W. Seattle"}}
-{"op":"update","match":{"class":"Route","shortName":"566"},"update":{"longName":"Auburn - Overlake"}}
-{"op":"update","match":{"class":"Route","shortName":"567"},"update":{"longName":"Kent - Overlake"}}
-{"op":"update","match":{"class":"Route","shortName":"574"},"update":{"longName":"Lakewood - SeaTac"}}
+{"op":"update","match":{"class":"Route","shortName":"574"},"update":{"longName":"Lakewood - Federal Way"}}
 {"op":"update","match":{"class":"Route","shortName":"577"},"update":{"longName":"Federal Way - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"578"},"update":{"longName":"Puyallup - Seattle"}}
-{"op":"update","match":{"class":"Route","shortName":"586"},"update":{"longName":"Tacoma - U. District"}}
 {"op":"update","match":{"class":"Route","shortName":"590"},"update":{"longName":"Tacoma - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"592"},"update":{"longName":"Olympia/DuPont - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"594"},"update":{"longName":"Lakewood - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"595"},"update":{"longName":"Gig Harbor - Seattle"}}
 {"op":"update","match":{"class":"Route","shortName":"596"},"update":{"longName":"Bonney Lake - Sumner"}}
+{"op":"update","match":{"class":"Route","shortName":"597"},"update":{"longName":"Night Bus Lakewood - Seattle"}}
 
 # Fix Trip Headsigns
 {"op":"update","match":{"class":"Trip"},"factory":"org.onebusaway.gtfs_transformer.impl.PierceTransitTripHeadsignCleanupModStrategy"}
-
-# Remove Dummy Stops
-{"op":"remove","match":{"class":"Stop","name":"DUMMY STOP"}}
-
-# Fix a bad shape
-#{"op":"transform","class":"org.onebusaway.gtfs_transformer.updates.ShapeTransformStrategy","shape_id":"620001","shape":"sxt_HbpajVL\\NjAHb[gNHcDv@wAF?}YnFCvAKjFyA|B}B","match_start":false,"match_end":false}
 
 # Add pickupType=1 to stops that have "drop off only" in name
 {"op":"update","match":{"class":"StopTime","stop.name":"Howell St & Minor Ave - drop off only"},"update":{"pickupType":"1"}}
@@ -2609,9 +2592,6 @@
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"997"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"998"}, "update":{"zone_id":"3"}}
 {"op":"update", "match":{"file":"stops.txt", "stop_id":"999"}, "update":{"zone_id":"3"}}
-
-# trip no longer serves last few stops
-#{"op":"trim_trip", "match":{"file":"trips.txt", "trip_headsign":"Olympia Via Lakewood"}, "from_stop_id":"6220"}
 
 {"op": "update", "match": {"class": "StopTime", "trip.route.id.id":"590", "trip.directionId":"0"}, "update": {"dropOffType":"0"} }
 {"op": "update", "match": {"class": "StopTime", "trip.route.id.id":"594", "trip.directionId":"0"}, "update": {"dropOffType":"0"} }
